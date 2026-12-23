@@ -60,7 +60,7 @@ const RASTREIO = "";
 // =======================================================================================
 const $ = id => document.getElementById(id);
 if (RASTREIO) { $("ras").href = RASTREIO; $("ras").hidden = false; $("st").innerHTML = "<strong>Já saiu da loja</strong> e está indo direto para a sua casa."; }
-else { $("ras").style.display = "none"; $("st").innerHTML = "<strong>Já está comprado</strong> e vai direto para a sua casa. O rastreio aparece aqui quando a loja enviar."; }
+else { $("ras").style.display = "none"; $("st").innerHTML = "Não deu tempo de chegar :(<br><strong>Mas já está comprado</strong> e vai direto para a sua casa."; }
 // barra: corre ate 99%, trava de proposito e so entao abre
 const passos = [[0,0],[500,38],[1000,71],[1500,99],[2700,99,"99%... calma"],[4000,99,"Brincadeira, é agora"],[5000,100]];
 if (matchMedia("(prefers-reduced-motion:reduce)").matches) $("tela").className = "pronto";
